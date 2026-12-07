@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>わたしのおすすめスポット：長浜ビーチリゾート 海音</title>
+    <meta
+      name="description"
+      content="長浜ビーチリゾート 海音を紹介します。地図・動画・お問い合わせフォームつき。"
+    />
+
+    <!-- ★⑥ OGP：SNS や LINE でシェアされた時のカード。URL は https:// から全部書く
+       「ユーザー名」を自分の GitHub のユーザー名に変える！ -->
+    <meta
+      property="og:title"
+      content="わたしのおすすめスポット：長浜ビーチリゾート 海音"
+    />
+    <meta
+      property="og:description"
+      content="長浜ビーチリゾート 海音を紹介します。地図・動画・お問い合わせフォームつき。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://itc-n26024.github.io/ch07/" />
+    <meta
+      property="og:image"
+      content="https://itc-n26024.github.io/ch07/images/ogp.jpg"
+    />
+    <meta property="og:site_name" content="わたしのおすすめスポット" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ★① スポットの名前を、自分のおすすめの場所に変える（背景画像は ★⑦ で CSS から） -->
+    <header class="site-header">
+      <h1>わたしのおすすめスポット</h1>
+      <p>長浜ビーチリゾート 海音</p>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2>どんな場所？</h2>
+        <p>
+          本島北部の今帰仁村にある長浜ビーチに面したコテージリゾートです。ここなら、現実世界を忘れて、癒やし時間を楽しめます。
+        </p>
+      </section>
+
+      <section>
+        <h2>場所と地図</h2>
+        <!-- PC では「表」と「地図」が横並び、スマホでは縦並び（CSS の @media） -->
+        <div class="location">
+          <table class="info">
+            <tr>
+              <th>住所</th>
+              <td>〒905-0426 沖縄県国頭郡今帰仁村諸志８０５</td>
+            </tr>
+            <tr>
+              <th>開園時間</th>
+              <td>
+                <a href="https://www.okinawa-kanon.com/">公式サイト</a>で確認
+              </td>
+            </tr>
+          </table>
+          <!-- ★② Google マップ →「共有」→「地図を埋め込む」→「HTML をコピー」して、ここに貼る -->
+          <div class="map">
+            <!--<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3579.37!2d127.71938!3d26.216999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sja!2sjp!4v1796004996259!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="首里城公園の地図"></iframe> -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3564.230034341013!2d127.94620602848931!3d26.705097188473616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e4f827d7cbc403%3A0xe24efe094acfa833!2z6ZW35rWc44OT44O844OB44Oq44K-44O844OIIOa1t-mfsw!5e0!3m2!1sja!2sjp!4v1796608127213!5m2!1sja!2sjp"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="長浜ビーチリゾート 海音の地図"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>動画で見る</h2>
+        <!-- ★③ YouTube →「共有」→「埋め込む」→「コピー」して、ここに貼る -->
+        <div class="video">
+          <iframe
+            width="560"
+            height="315"
+            src="https://youtube.com/shorts/o9XtaaL53Pc?si=cURAjcHjQte6MsM4"
+            title="海音Log (11s)"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="note">動画：家族で海音Log（11s）」</p>
+      </section>
+
+      <section>
+        <h2>お問い合わせ</h2>
+        <!-- ★④ 03-form で作ったフォームを持ってきてOK -->
+        <form class="contact" action="thanks.html" method="get">
+          <label for="name">お名前</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">メッセージ</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+
+          <button type="submit">送信する</button>
+        </form>
+
+        <!-- ★⑤ mailto：押すとメールアプリが開く。example.com は「例」専用のドメインなので、実際には届かない -->
+        <p class="mail">
+          メールでも受け付けています：<a
+            class="btn"
+            href="mailto:info@example.com?subject=おすすめスポットについて"
+            >メールで問い合わせる</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small
+        >&copy; 2026 わたしのおすすめスポット ／ 画像：ChatGPT で生成</small
+      >
+    </footer>
+  </body>
+</html>
